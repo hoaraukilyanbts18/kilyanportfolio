@@ -1,0 +1,394 @@
+{
+ "maj": "2026-12-17T07:35:56.195Z",
+ "sources": [
+  {
+   "nom": "Le Monde Informatique (IA)",
+   "ok": true
+  },
+  {
+   "nom": "Le Monde Informatique (dév.)",
+   "ok": true
+  },
+  {
+   "nom": "Developpez.com (IA)",
+   "ok": true
+  },
+  {
+   "nom": "Developpez.com (Web)",
+   "ok": true
+  },
+  {
+   "nom": "Next",
+   "ok": true
+  },
+  {
+   "nom": "CNIL",
+   "ok": true
+  },
+  {
+   "nom": "The Hacker News",
+   "ok": true
+  },
+  {
+   "nom": "GitHub Copilot (changelog)",
+   "ok": true
+  },
+  {
+   "nom": "GitHub Blog (IA)",
+   "ok": true
+  }
+ ],
+ "articles": [
+  {
+   "titre": "OpenAI annonce que l'un de ses modèles d'IA a résolu la conjecture de Beal, un célèbre problème mathématique doté d'une récompense d'un million $",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390218/OpenAI-annonce-que-l-un-de-ses-modeles-d-IA-a-resolu-la-conjecture-de-Beal-un-celebre-probleme-mathematique-dote-d-une-recompense-d-un-million/",
+   "source": "Developpez.com (IA)",
+   "langue": "fr",
+   "date": "2026-12-17T05:00:00.000Z",
+   "theme": "actu",
+   "extrait": "OpenAI a annoncé qu'un de ses modèles d'intelligence artificielle avait résolu la conjecture de Beal, un célèbre problème mathématique assorti d'une récompense d'un million de…"
+  },
+  {
+   "titre": "GitHub Copilot is now generally available in Xcode",
+   "lien": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "source": "GitHub Copilot (changelog)",
+   "langue": "en",
+   "date": "2026-12-17T01:09:56.000Z",
+   "theme": "outil",
+   "extrait": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic…"
+  },
+  {
+   "titre": "Enterprise teams now support up to 15,000 members",
+   "lien": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "source": "GitHub Copilot (changelog)",
+   "langue": "en",
+   "date": "2026-12-16T21:24:56.000Z",
+   "theme": "actu",
+   "extrait": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit…"
+  },
+  {
+   "titre": "Assign code scanning alerts to agentic autofix via REST API",
+   "lien": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "source": "GitHub Copilot (changelog)",
+   "langue": "en",
+   "date": "2026-12-16T19:42:21.000Z",
+   "theme": "actu",
+   "extrait": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same…"
+  },
+  {
+   "titre": "How to use evals to make GitHub Copilot more effective",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "source": "GitHub Blog (IA)",
+   "langue": "en",
+   "date": "2026-12-16T17:31:44.000Z",
+   "theme": "outil",
+   "extrait": "This step-by-step guide will help you make and improve the skills you use every day."
+  },
+  {
+   "titre": "MCP Apps in the GitHub Copilot app",
+   "lien": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "source": "GitHub Copilot (changelog)",
+   "langue": "en",
+   "date": "2026-12-16T16:50:08.000Z",
+   "theme": "outil",
+   "extrait": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview."
+  },
+  {
+   "titre": "GPT-6.3 Astra devine les codes des iPhone et reconstitue les documents déchiquetés",
+   "lien": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
+   "source": "Next",
+   "langue": "fr",
+   "date": "2026-12-16T15:23:27.000Z",
+   "theme": "actu",
+   "extrait": "GPT-6.3 Astra, le modèle le plus puissant de la nouvelle famille d’OpenAI, pourrait bien signer la mort des codes de déverrouillage… et des puzzles. Deux expériences illustrent les…"
+  },
+  {
+   "titre": "☕️ Copilot va beaucoup mieux, selon Microsoft",
+   "lien": "https://next.ink/brief-article/copilot-va-beaucoup-mieux-selon-microsoft/",
+   "source": "Next",
+   "langue": "fr",
+   "date": "2026-12-16T07:49:00.000Z",
+   "theme": "outil",
+   "extrait": "Copilot compte plus de 80 millions d’utilisateurs professionnels actifs par semaine (versions gratuite et payante confondues), a révélé Jacob Andreou, vice-président de Microsoft…"
+  },
+  {
+   "titre": "Les responsables d'Epic Games suscitent la polémique en affirmant que l'intelligence artificielle pourrait créer un jeu comme GTA 6 en quelques mois",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390167/Les-responsables-d-Epic-Games-suscitent-la-polemique-en-affirmant-que-l-intelligence-artificielle-pourrait-creer-un-jeu-comme-GTA-6-en-quelques-mois/",
+   "source": "Developpez.com (IA)",
+   "langue": "fr",
+   "date": "2026-12-16T06:56:00.000Z",
+   "theme": "actu",
+   "extrait": "La polémique trouve son origine dans les déclarations publiques sur le réseau X de Daniel Vogel (directeur des opérations d'Epic Games), immédiatement validées par le PDG Tim…"
+  },
+  {
+   "titre": "On-demand secret scanning expands to VS Code Chat",
+   "lien": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+   "source": "GitHub Copilot (changelog)",
+   "langue": "en",
+   "date": "2026-12-16T02:12:13.000Z",
+   "theme": "outil",
+   "extrait": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK…"
+  },
+  {
+   "titre": "Fujifilm et Ricoh mettent en garde contre les firmwares d’appareils photo bricolés à l’IA",
+   "lien": "https://next.ink/274141/fujifilm-et-ricoh-mettent-en-garde-contre-les-firmwares-dappareils-photo-bricoles-a-lia/",
+   "source": "Next",
+   "langue": "fr",
+   "date": "2026-12-15T16:24:24.000Z",
+   "theme": "actu",
+   "extrait": "Les outils de vibe-coding ouvrent de nouvelles possibilités aux photographes bricoleurs pour faire sauter les limites de leurs appareils et ajouter de nouvelles fonctions. Mais…"
+  },
+  {
+   "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "source": "GitHub Blog (IA)",
+   "langue": "en",
+   "date": "2026-12-15T16:00:00.000Z",
+   "theme": "outil",
+   "extrait": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1."
+  },
+  {
+   "titre": "ONLYOFFICE présente Agent Skills, une collection de ressources pour les agents de programmation basés sur l'IA",
+   "lien": "https://onlyoffice.developpez.com/actu/390149/ONLYOFFICE-presente-Agent-Skills-une-collection-de-ressources-pour-les-agents-de-programmation-bases-sur-l-IA/",
+   "source": "Developpez.com (IA)",
+   "langue": "fr",
+   "date": "2026-12-15T14:40:00.000Z",
+   "theme": "outil",
+   "extrait": "ONLYOFFICE est une suite bureautique open source conçue pour les développeurs qui ont besoin de fonctionnalités d'édition de documents flexibles et prêtes à l'intégration. Elle…"
+  },
+  {
+   "titre": "DeepSeek lance la version V4.1-Flash-1214 de son modèle d'IA, avec son interface web, son application mobile et son API passant toutes simultanément au nouveau modèle",
+   "lien": "https://intelligence-artificielle.developpez.com/actu/390131/DeepSeek-lance-la-version-V4-1-Flash-1214-de-son-modele-d-IA-avec-son-interface-web-son-application-mobile-et-son-API-passant-toutes-simultanement-au-nouveau-modele/",
+   "source": "Developpez.com (IA)",
+   "langue": "fr",
+   "date": "2026-12-15T13:39:00.000Z",
+   "theme": "actu",
+   "extrait": "DeepSeek a lancé la version V4.1-Flash-1214 le 14 décembre, avec une mise à jour simultanée de son interface web, de son application mobile et de son API. La méthode d'appel de…"
+  },
+  {
+   "titre": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "lien": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-15T12:35:00.000Z",
+   "theme": "risque",
+   "extrait": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability…"
+  },
+  {
+   "titre": "DeepSeek V4.1 Flash progresse dans la programmation et l'IA agentique",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-v4-1-flash-progresse-dans-la-programmation-et-l-ia-agentique",
+   "source": "Le Monde Informatique (IA)",
+   "langue": "fr",
+   "date": "2026-12-15T10:36:01.000Z",
+   "theme": "actu",
+   "extrait": "Avec DeepSeek-V4.1-Flash-1214, le fournisseur chinois améliore les capacités de programmation et d'utilisation autonome des ordinateurs de son modèle à poids ouverts. Entraînée sur…"
+  },
+  {
+   "titre": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "lien": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T15:37:39.000Z",
+   "theme": "risque",
+   "extrait": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious…"
+  },
+  {
+   "titre": "Microsoft publie Visual Studio Code 1.150, permettant de travailler sur plusieurs dossiers locaux et dépôts Git au sein d'une seule session, et de travailler depuis son téléphone ou son navigateur",
+   "lien": "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-14T14:06:00.000Z",
+   "theme": "outil",
+   "extrait": "Microsoft a publié Visual Studio Code 1.150. Cette version permet de travailler sur plusieurs dossiers et dépôts ne nécessite plus de sessions distinctes. En outre, elle permet aux…"
+  },
+  {
+   "titre": "92 % des développeurs web ont utilisé l'IA dans le cadre de leur travail avec un CMS, selon le rapport State of CMS 2026, qui fait l'objet de controverse en raison de son faible échantillon (291 développeurs)",
+   "lien": "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-14T09:09:00.000Z",
+   "theme": "etude",
+   "extrait": "92 % des développeurs web ont utilisé l'IA dans le cadre de leur travail avec un CMS, selon le rapport State of CMS 2026 Qui fait l'objet de controverse en raison de son faible…"
+  },
+  {
+   "titre": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "lien": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-14T07:57:25.000Z",
+   "theme": "risque",
+   "extrait": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial…"
+  },
+  {
+   "titre": "GPT-6.3 Astra : OpenAI mise sur les coûts d'inférence pour se démarquer",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/gpt-6-3-astra-openai-mise-sur-les-couts-d-inference-pour-se-demarquer",
+   "source": "Le Monde Informatique (IA)",
+   "langue": "fr",
+   "date": "2026-12-14T06:30:00.000Z",
+   "theme": "actu",
+   "extrait": "Avec GPT-6.3 Astra, OpenAI améliore les capacités de son modèle phare en programmation, en ingénierie et dans le traitement de contenus audiovisuels. Si l'éditeur revendique un…"
+  },
+  {
+   "titre": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "lien": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-12T10:10:06.000Z",
+   "theme": "risque",
+   "extrait": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET…"
+  },
+  {
+   "titre": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "lien": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T12:40:00.000Z",
+   "theme": "risque",
+   "extrait": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail…"
+  },
+  {
+   "titre": "Google met fin au développement actif de TensorFlow après onze ans",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/google-met-fin-au-developpement-actif-de-tensorflow-apres-onze-ans",
+   "source": "Le Monde Informatique (dév.)",
+   "langue": "fr",
+   "date": "2026-12-11T09:46:22.000Z",
+   "theme": "actu",
+   "extrait": "Google réduit ses investissements dans TensorFlow à la maintenance et aux mises à jour de sécurité. Avec la version 2.22 de son framework open source, le groupe privilégie…"
+  },
+  {
+   "titre": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "lien": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-11T08:13:21.000Z",
+   "theme": "risque",
+   "extrait": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block…"
+  },
+  {
+   "titre": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains et Spring",
+   "lien": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-10T13:14:00.000Z",
+   "theme": "outil",
+   "extrait": "Spring AI est un framework d'application dédié à l'ingénierie de l'IA. Son objectif est d'appliquer les principes de conception de l'écosystème Spring, tels que la portabilité et…"
+  },
+  {
+   "titre": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
+   "source": "Le Monde Informatique (IA)",
+   "langue": "fr",
+   "date": "2026-12-10T09:19:37.000Z",
+   "theme": "outil",
+   "extrait": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre mars et juillet, tandis…"
+  },
+  {
+   "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "lien": "https://www.cnil.fr/fr/paname",
+   "source": "CNIL",
+   "langue": "fr",
+   "date": "2026-12-08T12:00:00.000Z",
+   "theme": "reglementation",
+   "extrait": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de…"
+  },
+  {
+   "titre": "Microsoft ouvre Copilot Code aux testeurs Windows aux États-Unis et au Canada",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-ouvre-copilot-code-aux-testeurs-windows-aux-etats-unis-et-au-canada",
+   "source": "Le Monde Informatique (IA)",
+   "langue": "fr",
+   "date": "2026-12-08T07:45:00.000Z",
+   "theme": "outil",
+   "extrait": "Microsoft étend les capacités de son assistant Copilot avec un environnement capable de créer des applications et des scripts à partir d'instructions en langage naturel. Accessible…"
+  },
+  {
+   "titre": "Le coût de l'IA dans les frameworks JavaScript, par Nolan Lawson",
+   "lien": "https://javascript.developpez.com/actu/389546/Le-cout-de-l-IA-dans-les-frameworks-JavaScript-par-Nolan-Lawson/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-08T03:59:00.000Z",
+   "theme": "outil",
+   "extrait": "L'une des choses qui m'agacent le plus dans la communauté du développement web, c'est que bon nombre de nos décisions reposent sur des impressions subjectives. Les frameworks sont…"
+  },
+  {
+   "titre": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "lien": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source": "GitHub Blog (IA)",
+   "langue": "en",
+   "date": "2026-12-07T16:54:29.000Z",
+   "theme": "outil",
+   "extrait": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial…"
+  },
+  {
+   "titre": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement volées sans valeur",
+   "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-05T15:45:00.000Z",
+   "theme": "risque",
+   "extrait": "Un artiste japonais a créé un site web délibérément vulnérable contenant 600 millions de données personnelles générées par intelligence artificielle (IA) dans le but de rendre les…"
+  },
+  {
+   "titre": "Snowflake investit plusieurs milliards de dollars dans Azure pour accélérer l'IA agentique",
+   "lien": "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique",
+   "source": "Le Monde Informatique (IA)",
+   "langue": "fr",
+   "date": "2026-12-03T10:58:51.000Z",
+   "theme": "actu",
+   "extrait": "Cet accord doit notamment accélérer le développement de l'IA agentique en entreprise, approfondir les intégrations avec Microsoft Foundry et Copilot et renforcer l'interopérabilité…"
+  },
+  {
+   "titre": "How do you build securely when AI is writing more of the code?",
+   "lien": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "source": "GitHub Blog (IA)",
+   "langue": "en",
+   "date": "2026-12-02T18:30:34.000Z",
+   "theme": "actu",
+   "extrait": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
+  },
+  {
+   "titre": "Microsoft publie Visual Studio Code 1.148, qui permet d'empêcher la mise en veille de votre PC lorsque les agents IA sont actifs et de créer des conteneurs de développement pour les sessions d'agent",
+   "lien": "https://visualstudio.developpez.com/actu/389696/Microsoft-publie-Visual-Studio-Code-1-148-qui-permet-d-empecher-la-mise-en-veille-de-votre-PC-lorsque-les-agents-IA-sont-actifs-et-de-creer-des-conteneurs-de-developpement-pour-les-sessions-d-agent/",
+   "source": "Developpez.com (Web)",
+   "langue": "fr",
+   "date": "2026-12-02T14:15:00.000Z",
+   "theme": "outil",
+   "extrait": "Microsoft a publié Visual Studio Code 1.148, qui apporte une série d'améliorations principalement axées sur l'optimisation de l'éditeur pour les agents d'intelligence artificielle…"
+  },
+  {
+   "titre": "ChatGPT esquisse les contours d’un OS pour smartphone",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/chatgpt-esquisse-les-contours-d-un-os-pour-smartphone",
+   "source": "Le Monde Informatique (dév.)",
+   "langue": "fr",
+   "date": "2026-12-01T07:45:00.000Z",
+   "theme": "actu",
+   "extrait": "Des fonctionnalités découvertes dans le code de ChatGPT pour Android suggèrent qu’OpenAI cherche à étendre le champ d’action de son assistant aux fonctions natives du smartphone…"
+  },
+  {
+   "titre": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "source": "GitHub Blog (IA)",
+   "langue": "en",
+   "date": "2026-11-30T17:30:00.000Z",
+   "theme": "outil",
+   "extrait": "How Copilot code review combines independent AI reviewers to find more bugs with less noise."
+  },
+  {
+   "titre": "Microsoft déclenche un « Code Red » après une panne majeure de Microsoft 365",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/microsoft-declenche-un-code-red-apres-une-panne-majeure-de-microsoft-365",
+   "source": "Le Monde Informatique (dév.)",
+   "langue": "fr",
+   "date": "2026-11-25T07:30:00.000Z",
+   "theme": "actu",
+   "extrait": "Microsoft a déclenché une procédure d’urgence baptisée « Code Red » après la panne mondiale qui a affecté Exchange Online, Outlook, Teams et Copilot les 12 et 13 novembre 2026…"
+  },
+  {
+   "titre": "ISAGRI déploie Claude auprès de ses 3 300 collaborateurs",
+   "lien": "https://www.lemondeinformatique.fr/applications-developpement/isagri-deploie-claude-aupres-de-ses-3-300-collaborateurs",
+   "source": "Le Monde Informatique (dév.)",
+   "langue": "fr",
+   "date": "2026-11-24T11:16:32.000Z",
+   "theme": "outil",
+   "extrait": "L'éditeur français de logiciels ISAGRI annonce la généralisation de Claude, l'assistant IA d'Anthropic, auprès de ses 3 300 salariés. Le groupe prévoit d'utiliser l'outil dans…"
+  }
+ ]
+}

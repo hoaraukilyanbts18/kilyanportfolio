@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veille technologique · Kilyan Hoarau</title>
+<meta name="description" content="Veille technologique de Kilyan Hoarau sur l'IA et le développement logiciel : outils, risques, réglementation.">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/veille.css">
 </head>
 <body>
 
@@ -21,96 +23,44 @@
   </div>
 </header>
 
+<main>
 <div class="page-head wide">
   <p class="kicker">Veille technologique</p>
   <h1>IA &amp; développement</h1>
   <p class="lede">Copilotes de code, IA générative : outils, risques et réglementation à suivre.</p>
 </div>
 
-<!-- Conteneur du widget : c'est lui qui manquait, d'où l'erreur "Cannot set properties of null" -->
-<div id="veille-ia-widget" style="min-height:200px;"></div>
-<p style="text-align:center;font-size:12px;margin-top:8px;">
-  <a href="#" id="veille-secours-lien" style="color:#89b4fa;">Afficher la version de secours (RSS)</a>
-</p>
+<div class="veille-body">
+  <section id="bloc-analyses" hidden>
+    <h2 style="margin-top:0">Mes analyses</h2>
+    <div id="analyses"></div>
+    <h2>Les articles</h2>
+  </section>
 
-<!-- ===== Script de la veille ===== -->
-<script>
-(function () {
-  var VEILLE_URL = "https://hoaraukilyanbts18.github.io/kilyanportfolio/docs/veille-ia.html";
-  var GH_OWNER   = "hoaraukilyanbts18";
-  var GH_REPO    = "kilyanportfolio";
-  var RSS_PATH   = "rss";
+  <div class="veille-barre" id="barre" hidden>
+    <div class="filters" id="filtres" role="group" aria-label="Filtrer par thème"></div>
+    <input class="veille-recherche" id="recherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les articles">
+  </div>
+  <p class="veille-etat" id="etat" role="status">Chargement…</p>
+  <div class="veille-grid" id="grille"></div>
+  <p style="text-align:center;margin-top:2rem"><button class="btn btn-outline" id="plus" type="button" hidden>Afficher plus d'articles</button></p>
+  <noscript><p>Cette page a besoin de JavaScript pour afficher les articles.</p></noscript>
 
-  var box = document.getElementById("veille-ia-widget");
-  if (!box) return; // sécurité supplémentaire si l'id venait à changer
+  <h2>Ma méthode</h2>
+  <ul class="methode">
+    <li><strong>Collecter.</strong> Un script lit les flux RSS que les sites publient eux-mêmes, du lundi au vendredi. Il n'aspire aucune page web.</li>
+    <li><strong>Trier.</strong> Il garde les articles liés à l'IA et au développement, retire les doublons et les classe par thème selon des mots-clés.</li>
+    <li><strong>Citer.</strong> Chaque article garde sa source, sa date et un lien vers l'original. Seul un court extrait est affiché.</li>
+  </ul>
+  <div class="veille-meta"><strong>Sources :</strong> <span id="sources"></span><br><span id="maj"></span></div>
+</div>
+</main>
 
-  function afficherRSS(motif) {
-    box.innerHTML = '<div style="padding:16px;font-family:sans-serif;font-size:12px;color:#f9e2af;">⚠️ ' + motif + ' — chargement du flux RSS de secours…</div>';
-    fetch("https://api.github.com/repos/" + GH_OWNER + "/" + GH_REPO + "/contents/" + RSS_PATH)
-      .then(function (r) { return r.json(); })
-      .then(function (fichiers) {
-        if (!Array.isArray(fichiers) || !fichiers.length) throw new Error("no-rss");
-        fichiers.sort(function (a, b) { return b.name.localeCompare(a.name); });
-        return fetch(fichiers[0].download_url);
-      })
-      .then(function (r) { return r.text(); })
-      .then(function (xmlTexte) {
-        var xml   = new DOMParser().parseFromString(xmlTexte, "text/xml");
-        var items = xml.querySelectorAll("item");
-        var html  = '<div style="padding:16px;font-family:sans-serif;">' +
-                    '<div style="font-size:11px;color:#f9e2af;margin-bottom:12px;">⚠️ Site principal indisponible — dernière veille connue (RSS)</div>';
-        items.forEach(function (item) {
-          var t = item.querySelector("title");
-          var l = item.querySelector("link");
-          html += '<div style="margin-bottom:8px;padding:8px 10px;border-left:2px solid #45475a;">' +
-                  '<a href="' + (l ? l.textContent : "#") + '" target="_blank" style="color:#89b4fa;font-size:13px;text-decoration:none;">' +
-                  (t ? t.textContent : "Sans titre") + '</a></div>';
-        });
-        html += '</div>';
-        box.innerHTML = html;
-      })
-      .catch(function () {
-        box.innerHTML = '<div style="padding:16px;color:#f38ba8;font-size:12px;">Veille indisponible pour le moment (site et flux RSS inaccessibles).</div>';
-      });
-  }
+<footer class="site-footer">
+  © 2026 Kilyan Hoarau · <a href="mailto:hoaraukilyanbts18@gmail.com">hoaraukilyanbts18@gmail.com</a>
+</footer>
 
-  var iframe = document.createElement("iframe");
-  iframe.src = VEILLE_URL + "?v=" + Date.now();
-  iframe.style.width = "100%";
-  iframe.style.border = "none";
-  iframe.style.display = "block";
-  iframe.loading = "lazy";
-  iframe.title = "Veille technologique";
-
-  iframe.onload = function () {
-    try {
-      var doc   = iframe.contentDocument;
-      var texte = ((doc.body && doc.body.innerText) || "").toLowerCase();
-      if (texte.indexOf("404") !== -1 || texte.indexOf("there isn't a github pages site here") !== -1) {
-        afficherRSS("Page introuvable (404)");
-        return;
-      }
-      iframe.style.height = doc.body.scrollHeight + "px";
-      box.style.border = "none";
-    } catch (e) {
-      // Domaine différent : impossible de lire le contenu, on garde l'iframe telle quelle
-      iframe.style.height = "1600px";
-    }
-  };
-  iframe.onerror = function () { afficherRSS("Page inaccessible"); };
-
-  box.innerHTML = "";
-  box.appendChild(iframe);
-
-  var lienSecours = document.getElementById("veille-secours-lien");
-  if (lienSecours) {
-    lienSecours.onclick = function (e) {
-      e.preventDefault();
-      afficherRSS("Basculé manuellement");
-    };
-  }
-})();
-</script>
-
+<script src="js/main.js"></script>
+<script src="js/veille.js"></script>
 </body>
 </html>

@@ -1,0 +1,22 @@
+/* Compléments de style.css pour la page veille */
+.veille-body { max-width: var(--maxw-wide); margin: 0 auto; padding: 0 2rem 4rem; }
+.veille-body h2 { font-size: 1.6rem; margin: 3.5rem 0 1rem; }
+.veille-body [hidden] { display: none; }
+.veille-barre { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.veille-barre .filters { margin: 0; }
+.veille-recherche { font: inherit; font-size: .92rem; padding: .5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink); width: 240px; max-width: 100%; }
+.veille-etat { color: var(--ink-soft); font-size: .9rem; }
+.card h3 { line-height: 1.35; overflow-wrap: anywhere; }
+.card h3 a { color: var(--ink); }
+.card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.card-date, .card-source { color: var(--ink-soft); }
+.methode { max-width: 68ch; color: var(--ink-soft); padding-left: 1.2rem; }
+.methode li { margin-bottom: .5rem; }
+.analyse { max-width: 68ch; margin-bottom: 2rem; }
+.analyse h3 { font-size: 1.25rem; margin-bottom: .2rem; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 720px) {
+  .veille-body { padding: 0 1.25rem 3rem; }
+  .veille-recherche { width: 100%; }
+}
+.tag-actu { color: var(--ink-soft); }
