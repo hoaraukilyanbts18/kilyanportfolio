@@ -1,5 +1,5 @@
 (function () {
-  var THEMES = { outil: 'Outils', risque: 'Risques', reglementation: 'Réglementation', etude: 'Études', actu: 'Actualités' };
+  var THEMES = { faille: 'Failles', secret: 'Fuites de secrets', piege: 'Outils piégés', parade: 'Se protéger' };
   var LOT = 12;
   var $ = function (id) { return document.getElementById(id); };
   var articles = [], theme = 'tous', visibles = LOT;

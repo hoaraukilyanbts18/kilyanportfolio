@@ -19,4 +19,20 @@
   .veille-body { padding: 0 1.25rem 3rem; }
   .veille-recherche { width: 100%; }
 }
-.tag-actu { color: var(--ink-soft); }
+.tag-faille { color: var(--brick); }
+.tag-secret { color: #7A5C1C; }
+.tag-piege { color: var(--slate); }
+.tag-parade { color: var(--accent); }
+.veille-body > h2:first-child { margin-top: 0; }
+.texte { max-width: 68ch; }
+.texte p, .texte li { color: var(--ink-soft); }
+.texte h3 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; }
+.texte a { text-decoration: underline; text-underline-offset: 3px; }
+.reponse { font-family: var(--serif); font-size: 1.3rem; line-height: 1.5; }
+.texte .reponse { color: var(--ink); }
+.texte .source { font-size: .88rem; }
+.texte pre { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 1rem 1.15rem; overflow-x: auto; font-size: .86rem; line-height: 1.6; }
+.taux { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+.taux caption { text-align: left; font-weight: 600; margin-bottom: .5rem; }
+.taux th, .taux td { text-align: left; padding: .5rem 0; border-bottom: 1px solid var(--line); font-weight: 500; }
+.taux td { text-align: right; font-variant-numeric: tabular-nums; }

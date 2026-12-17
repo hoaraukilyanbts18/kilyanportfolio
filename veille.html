@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veille technologique · Kilyan Hoarau</title>
-<meta name="description" content="Veille technologique de Kilyan Hoarau sur l'IA et le développement logiciel : outils, risques, réglementation.">
+<meta name="description" content="Veille technologique de Kilyan Hoarau sur la sécurité du code écrit avec l'IA : failles, fuites de secrets, outils piégés et bonnes pratiques.">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/veille.css">
 </head>
@@ -26,17 +26,60 @@
 <main>
 <div class="page-head wide">
   <p class="kicker">Veille technologique</p>
-  <h1>IA &amp; développement</h1>
-  <p class="lede">Copilotes de code, IA générative : outils, risques et réglementation à suivre.</p>
+  <h1>Peut-on faire confiance au code écrit avec l'IA ?</h1>
+  <p class="lede">Ma veille porte sur un seul sujet : la sécurité du code produit avec des assistants comme Copilot, Claude Code ou Cursor.</p>
 </div>
 
 <div class="veille-body">
+  <h2>L'essentiel</h2>
+  <div class="texte">
+    <p class="reponse">Oui pour gagner du temps, non les yeux fermés. Un code généré peut marcher et contenir une faille : il faut le relire et le tester comme n'importe quel code.</p>
+
+    <h3>1. Le code fonctionne, mais il n'est pas toujours sûr</h3>
+    <p>En 2025, Veracode a fait écrire du code à plus de 100 modèles d'IA : 45 % des échantillons contenaient une faille du Top 10 de l'OWASP, la liste des risques web les plus critiques. Les modèles plus récents écrivaient un code qui marche mieux, mais pas plus sûr.</p>
+    <table class="taux">
+      <caption>Part des tests de sécurité ratés, par langage</caption>
+      <tr><th scope="row">Java</th><td>72 %</td></tr>
+      <tr><th scope="row">C#</th><td>45 %</td></tr>
+      <tr><th scope="row">JavaScript</th><td>43 %</td></tr>
+      <tr><th scope="row">Python</th><td>38 %</td></tr>
+    </table>
+    <p>Autre risque : la fausse confiance. Dans une étude universitaire, les participants aidés par une IA ont écrit un code moins sûr, tout en croyant plus souvent qu'il l'était. L'étude a été menée avec un modèle de 2022, donc les outils ont changé depuis.</p>
+    <p>Exemple classique en PHP, l'injection SQL. La recherche marche dans les deux cas, mais la première version laisse un attaquant modifier la requête :</p>
+<pre tabindex="0"><code>// Dangereux : le texte saisi devient du SQL
+$pdo-&gt;query("SELECT * FROM produits WHERE nom = '$nom'");
+
+// Sûr : requête préparée
+$req = $pdo-&gt;prepare("SELECT * FROM produits WHERE nom = ?");
+$req-&gt;execute([$nom]);</code></pre>
+    <p class="source">Sources : <a href="https://www.veracode.com/blog/genai-code-security-report/">Veracode, 2025</a> · <a href="https://arxiv.org/abs/2211.03622">Perry et al., CCS 2023</a> · <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/">GitHub, 2026</a></p>
+
+    <h3>2. Des secrets peuvent fuiter</h3>
+    <p>Un agent de code a souvent accès au terminal. Il peut donc lire un fichier <code>.env</code> et recopier une clé d'API ou un mot de passe dans l'historique de la conversation. GitGuardian indique qu'environ 70 % des secrets trouvés dans ces sessions en août 2026 étaient encore valides, donc utilisables par un attaquant.</p>
+    <p class="source">Source : <a href="https://blog.gitguardian.com/vibe-coding-governance/">GitGuardian, 2026</a> (cette entreprise vend des outils de détection)</p>
+
+    <h3>3. Les outils eux-mêmes peuvent être piégés</h3>
+    <p>En décembre 2026, une version piégée de <code>zotero-mcp-server</code> a été publiée sur PyPI. Ce paquet, téléchargé plus de 10 000 fois par semaine, relie des assistants IA à une bibliothèque Zotero. Le code malveillant est passé par le compte GitHub du responsable du projet.</p>
+    <p>L'injection de prompt est un autre piège : des instructions cachées dans une page ou un fichier que l'IA lit peuvent changer son comportement.</p>
+    <p class="source">Sources : <a href="https://socket.dev/blog/zotero-mcp-compromise">Socket, 2026</a> · <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP, 2025</a></p>
+
+    <h3>Les bons réflexes</h3>
+    <ul>
+      <li>Relire et comprendre chaque ligne avant de l'accepter.</li>
+      <li>Utiliser des requêtes préparées et échapper tout ce qu'on affiche.</li>
+      <li>Garder les clés hors du code, et changer tout de suite une clé qui a fuité.</li>
+      <li>Vérifier qu'un paquet proposé par l'IA existe et qu'il est bien maintenu.</li>
+      <li>Lancer une analyse de sécurité automatique avant de fusionner le code.</li>
+    </ul>
+    <p class="source">Pour aller plus loin : <a href="https://cyber.gouv.fr/actualites/lanssi-et-le-bsi-publient-leurs-recommandations-de-securite-concernant-les-assistants-de-programmation-bases-sur-lia/">les recommandations de l'ANSSI et du BSI</a>. Synthèse mise à jour le 17 décembre 2026.</p>
+  </div>
+
   <section id="bloc-analyses" hidden>
-    <h2 style="margin-top:0">Mes analyses</h2>
+    <h2>Mes analyses</h2>
     <div id="analyses"></div>
-    <h2>Les articles</h2>
   </section>
 
+  <h2>Les derniers articles</h2>
   <div class="veille-barre" id="barre" hidden>
     <div class="filters" id="filtres" role="group" aria-label="Filtrer par thème"></div>
     <input class="veille-recherche" id="recherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les articles">
@@ -49,7 +92,7 @@
   <h2>Ma méthode</h2>
   <ul class="methode">
     <li><strong>Collecter.</strong> Un script lit les flux RSS que les sites publient eux-mêmes, du lundi au vendredi. Il n'aspire aucune page web.</li>
-    <li><strong>Trier.</strong> Il garde les articles liés à l'IA et au développement, retire les doublons et les classe par thème selon des mots-clés.</li>
+    <li><strong>Trier.</strong> Il garde les articles qui parlent à la fois d'IA, de sécurité et de développement, retire les doublons et les classe par thème selon des mots-clés.</li>
     <li><strong>Citer.</strong> Chaque article garde sa source, sa date et un lien vers l'original. Seul un court extrait est affiché.</li>
   </ul>
   <div class="veille-meta"><strong>Sources :</strong> <span id="sources"></span><br><span id="maj"></span></div>

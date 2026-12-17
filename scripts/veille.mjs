@@ -1,4 +1,5 @@
-// Collecte de la veille à partir de flux RSS/Atom publiés par les sites eux-mêmes.
+// Sujet de la veille : la sécurité du code écrit avec l'IA.
+// Collecte à partir de flux RSS/Atom publiés par les sites eux-mêmes.
 // Aucune page web n'est aspirée : on lit seulement les flux prévus pour ça.
 // Lancer à la main : node scripts/veille.mjs   (Node 20 ou plus, sans dépendance)
 import { readFile, writeFile } from 'node:fs/promises';
@@ -8,28 +9,36 @@ const MAX_ARTICLES = 60;
 const MAX_PAR_SOURCE = 12;
 const MAX_JOURS = 120;
 
-// iaSeule: true = flux déjà spécialisé (droit, sécurité) : il suffit que le titre parle d'IA
+// dejaIA: true = le flux ne parle que d'IA, le titre n'a pas besoin de le répéter
 const SOURCES = [
+  { nom: 'Le Monde Informatique (sécurité)', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml' },
   { nom: 'Le Monde Informatique (IA)', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/intelligence-artificielle/rss.xml' },
-  { nom: 'Le Monde Informatique (dév.)', url: 'https://www.lemondeinformatique.fr/flux-rss/thematique/developpement/rss.xml' },
+  { nom: 'Developpez.com (sécurité)', url: 'https://securite.developpez.com/index/rss' },
   { nom: 'Developpez.com (IA)', url: 'https://intelligence-artificielle.developpez.com/index/rss' },
-  { nom: 'Developpez.com (Web)', url: 'https://web.developpez.com/index/rss' },
+  { nom: 'IT-Connect', url: 'https://www.it-connect.fr/feed/' },
   { nom: 'Next', url: 'https://next.ink/feed/' },
-  { nom: 'CNIL', url: 'https://www.cnil.fr/fr/rss.xml', theme: 'reglementation', iaSeule: true },
-  { nom: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews', langue: 'en', theme: 'risque', iaSeule: true },
-  { nom: 'GitHub Copilot (changelog)', url: 'https://github.blog/changelog/label/copilot/feed/', langue: 'en' },
-  { nom: 'GitHub Blog (IA)', url: 'https://github.blog/ai-and-ml/feed/', langue: 'en' },
+  { nom: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews', langue: 'en' },
+  { nom: 'GitHub (sécurité)', url: 'https://github.blog/security/feed/', langue: 'en' },
+  { nom: 'GitHub Copilot (changelog)', url: 'https://github.blog/changelog/label/copilot/feed/', langue: 'en', dejaIA: true },
+  { nom: 'GitGuardian', url: 'https://blog.gitguardian.com/rss/', langue: 'en' },
+  { nom: 'Snyk', url: 'https://snyk.io/blog/feed/', langue: 'en' },
+  { nom: 'Socket', url: 'https://socket.dev/api/blog/feed.atom', langue: 'en' },
+  { nom: 'Trail of Bits', url: 'https://blog.trailofbits.com/feed/', langue: 'en' },
 ];
 
-// \b ne connaît pas les accents : on compare sur du texte sans accents, en minuscules
-const IA = /\b(ia|ai|llm|gpt|chatgpt|copilot|claude|gemini|mistral|openai|anthropic|codex|cursor|agents?|agentique|agentic|intelligence artificielle|machine learning)\b/;
-const DEV = /\b(code|coder|codage|coding|codex|copilot|cursor|developpeu(r|se|rs|ses)|developpement (web|logiciel|d'app\w*|d'agents?)|developers?|software|programmation|programming|github|gitlab|ide|sdk|mcp|open source|javascript|typescript|python|java|kotlin|php|bugs?|pull requests?)\b/;
-// Le premier thème reconnu dans le titre gagne ; sinon l'article va dans « Actualités »
+// Un article est gardé s'il parle à la fois d'IA, de sécurité et de développement.
+// Les mots sont cherchés dans un texte sans accents, en minuscules.
+const IA = /\b(ia|ai|llms?|chatgpt|copilot|claude|gemini|codex|cursor|agents?|agentique|agentic|vibe coding|mcp|prompts?)\b/;
+const SECU = /\b(failles?|vulnerabilit\w*|vulnerable|secur\w*|cybersecurite|attaqu\w*|attack\w*|malware|malveillant\w*|injections?|cve|backdoor|secrets?|credentials?|exploit\w*|supply chain|pirat\w*|compromise\w*)\b/;
+const DEV = /\b(code|coding|codage|developpeu\w*|developers?|copilot|codex|cursor|github|gitlab|npm|pypi|mcp|vs code|visual studio|open source|pull requests?|depots?|repositor\w*|packages?|paquets?)\b/;
+const BRUIT = /\b(webinar|webinaire|podcast|recap|bulletin)\b/;
+
+// Le premier thème reconnu dans le titre gagne, puis on regarde le résumé
 const THEMES = [
-  ['reglementation', /\b(ai act|rgpd|cnil|reglement\w*|loi|directive|juridique|justice|tribunal|proces|copyright|droits? d'auteur|amende|commission europeenne|conformite|souverain\w*)\b/],
-  ['risque', /\b(failles?|vulnerabilit\w*|securite|cybersecurite|security|attaques?|attack\w*|malware|malveillant\w*|piratage|pirates?|fuites?|injections?|cve|risques?|backdoor|phishing)\b/],
-  ['etude', /\b(etudes?|sondage|enquete|rapport|selon une|survey|research|chercheurs?|benchmark|barometre|etat de l'ia)\b/],
-  ['outil', /\b(copilot|codex|cursor|claude|visual studio|vs code|xcode|sdk|mcp|framework\w*|librairie|bibliotheque|agents?|ide|cli|github|spring|python|java|kotlin|javascript|typescript)\b/],
+  ['piege', /\b(malware|malveillant\w*|backdoor|supply chain|compromise\w*|hijack\w*|inject\w*|prompts?|npm|pypi|paquets?|packages?|implant\w*|pieg\w*|hidden)\b/],
+  ['secret', /\b(secrets?|credentials?|tokens?|fuites?|leak\w*|cles?|keys?|identifiants?|mots? de passe)\b/],
+  ['parade', /\b(how to|comment|governance|securing|secure|securely|security teams|proteg\w*|protect\w*|scan\w*|review|autofix|patch\w*|fix\w*|remediation|benchmark|playbook|sandbox\w*|guardrails|firewall)\b/],
+  ['faille', /\b(failles?|vulnerabilit\w*|vulnerable|cve|bugs?|flaws?|exploit\w*|risques?)\b/],
 ];
 
 const sansAccents = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/’/g, "'").toLowerCase();
@@ -91,12 +100,14 @@ async function lire(source) {
     if (resume.startsWith(titre)) resume = resume.slice(titre.length).replace(/^[\s.:–-]+/, '');
     const date = new Date(texte(balise(b, 'pubDate', 'published', 'updated', 'dc:date')));
     const t = sansAccents(titre + ' ' + resume);
-    const garder = source.iaSeule ? IA.test(sansAccents(titre)) : IA.test(t) && DEV.test(t);
+    const cible = t.slice(0, 700);
+    const garder = IA.test(cible) && SECU.test(cible) && DEV.test(cible)
+      && (source.dejaIA || IA.test(sansAccents(titre))) && !BRUIT.test(sansAccents(titre));
     if (!garder || !titre || !lien(b) || isNaN(date)) return null;
     return {
       titre, lien: lien(b), source: source.nom, langue: source.langue ?? 'fr',
       date: date.toISOString(),
-      theme: source.theme ?? THEMES.find(([, re]) => re.test(sansAccents(titre)))?.[0] ?? 'actu',
+      theme: (THEMES.find(([, re]) => re.test(sansAccents(titre))) ?? THEMES.find(([, re]) => re.test(cible)))?.[0] ?? 'faille',
       extrait: couper(resume, 180),
     };
   }).filter(Boolean);
