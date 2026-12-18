@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T07:50:25.965Z",
+ "maj": "2026-12-18T09:39:44.494Z",
  "sources": [
   {
    "nom": "Le Monde Informatique (sécurité)",
@@ -55,6 +55,42 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-18T05:21:43.000Z",
+   "theme": "faille",
+   "extrait": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected…"
+  },
+  {
+   "titre": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "lien": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T14:49:19.000Z",
+   "theme": "piege",
+   "extrait": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500…"
+  },
+  {
+   "titre": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "lien": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-17T14:24:20.000Z",
+   "theme": "secret",
+   "extrait": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is…"
+  },
+  {
+   "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "source": "IT-Connect",
+   "langue": "fr",
+   "date": "2026-12-17T08:15:00.000Z",
+   "theme": "secret",
+   "extrait": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer…"
+  },
   {
    "titre": "Vibe Coding Governance: How to Secure Vibe Coding in Your Organization",
    "lien": "https://blog.gitguardian.com/vibe-coding-governance/",
