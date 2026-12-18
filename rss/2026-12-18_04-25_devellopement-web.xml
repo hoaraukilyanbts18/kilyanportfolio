@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille IA - Devellopement Web</title>
+    <link>https://github.com/hoaraukilyanbts18/kilyanportfolio</link>
+    <description>Veille technologique automatisee sur : devellopement web</description>
+    <language>fr</language>
+    <lastBuildDate>Fri, 18 Dec 2026 04:25:23 +0000</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+  <item>
+    <title>Intelligence artificielle dans le développement web : modèles ...</title>
+    <link>https://www.dualmedia.fr/ia-developpement-web-2026/</link>
+    <description>Panorama technique des modèles et assistants d’intelligence artificielle dans le développement web, avec méthodes concrètes, bonnes pratiques de gouvernance et repères de choix pour coder efficacement en 2026. Dans de nombreuses équipes, l’IA s’impose comme une brique d’infrastructure au même titre que le contrôle de version, l’intégration continue et l’observabilité. DualMedia, agence web et mobile, accompagne cette adoption en cadrant les usages et en industrialisant les flux, depuis la conception jusqu’au déploiement, comme détaillé dans ce guide sur l’intégration de l’IA dans les applications web et mobile.</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">https://www.dualmedia.fr/ia-developpement-web-2026/</guid>
+  </item>
+  <item>
+    <title>Intelligence artificielle : actualités et tendances sur JDN</title>
+    <link>https://www.journaldunet.com/intelligence-artificielle/</link>
+    <description>Les informations recueillies sont destinées à CCM Benchmark Group pour vous assurer l'envoi de votre newsletter. Elles seront également utilisées sous réserve des options souscrites, par CCM Benchmark Group à des fins de ciblage publicitaire et prospection commerciale au sein du Groupe Le Figaro, ainsi qu’avec nos partenaires commerciaux. Lors de votre inscription sur ce formulaire, des données personnelles (dont votre adresse email sous forme hachée et pseudonymisée) peuvent être partagées avec nos partenaires Data à des fins de personnalisation de la publicité et des contenus qui vous sont proposés.</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">https://www.journaldunet.com/intelligence-artificielle/</guid>
+  </item>
+  <item>
+    <title>Intelligence artificielle et sites web : ce qui change en 2026</title>
+    <link>/go/v1/AbgOD7HuOgveayS1YAEKvt5O4muYoyGJlJGHnKFaihBcNb5CGszMNsgMJsvEGDkaTjuVNWTDVkBw1xwVO-NprjLczFKgf_i_7TTuo79GGGhLgwhios9D7Fv3oGlkO8NoniEPxa8aJR8Kitt9Y1kMjZNwy_KSrOxTDpMHITNQbzWEDi02OnrW6VfAAT4GZS-LTxa2tHWmJ37EU21wYE_VbQxIc3yIB411iTiALVM94TfQ7sj-Oqg3ec5JTisJ</link>
+    <description>September 23, 2026 - En 2026, l’IA accélère le développement web de 30 à 50 % sur les tâches répétitives et facilite la rédaction de contenu, mais…</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AbgOD7HuOgveayS1YAEKvt5O4muYoyGJlJGHnKFaihBcNb5CGszMNsgMJsvEGDkaTjuVNWTDVkBw1xwVO-NprjLczFKgf_i_7TTuo79GGGhLgwhios9D7Fv3oGlkO8NoniEPxa8aJR8Kitt9Y1kMjZNwy_KSrOxTDpMHITNQbzWEDi02OnrW6VfAAT4GZS-LTxa2tHWmJ37EU21wYE_VbQxIc3yIB411iTiALVM94TfQ7sj-Oqg3ec5JTisJ</guid>
+  </item>
+  <item>
+    <title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
+    <description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability were released last week.</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
+  </item>
+  <item>
+    <title>Nouveautés du développement web : IA, PWA et mobile-first</title>
+    <link>/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_jNpccWOstnW6cH3FuBAxPo_u8_uc0TCaH7JPJlllKK29GFJBJ8AY5JiUC_eAj8xVRl2G-voufVrTylcDhK6YGa9cq5aWPtzeBrd6DjeU4OCW_lsmQnYLLUCcTerAvmy6p6nU7zw9w_k4o7QsDSUWjivsm_E-jfKHQC55_uGU0qqrzipUAsxM5OmojqnYWPO4HdwGiegm6g1c5g1YElrCJXYsNfw6ta9u0xgE</link>
+    <description>September 13, 2026 - Les nouveautés en matière de développement web à surveiller : privilégiez l’Intelligence artificielle et le Machine Learning…</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_jNpccWOstnW6cH3FuBAxPo_u8_uc0TCaH7JPJlllKK29GFJBJ8AY5JiUC_eAj8xVRl2G-voufVrTylcDhK6YGa9cq5aWPtzeBrd6DjeU4OCW_lsmQnYLLUCcTerAvmy6p6nU7zw9w_k4o7QsDSUWjivsm_E-jfKHQC55_uGU0qqrzipUAsxM5OmojqnYWPO4HdwGiegm6g1c5g1YElrCJXYsNfw6ta9u0xgE</guid>
+  </item>
+  <item>
+    <title>AI in Web Development 2026: Benefits, Risks, Tools &amp; Future ...</title>
+    <link>https://www.designrush.com/trends/ai-and-web-development</link>
+    <description>Oct 31, 2025 · Explore how AI is transforming web development in 2026 through automation, personalization, faster delivery, and smarter UX design.</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">https://www.designrush.com/trends/ai-and-web-development</guid>
+  </item>
+  <item>
+    <title>Développement web augmenté par l'IA : outils, modèles et usages</title>
+    <link>/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_gx5P46E7AOGbdXJHOE_4QcdeNyoufFU9Pap1NmXF1bP1wnaF6nmSEvdPoMtaBdLYMGtoMHZHFeJVjFhHBXnHIiEqn9h7HqNiiS8c_9ZAwP_nDvj4aKMiA2v4XQmXAUc9xcbQH11ygmZ_uHgX2WR7wBtDPIcvXzaQH1La_3OSwHDqX-A0tGgL</link>
+    <description>October 14, 2026 - En 2026, l’intelligence artificielle générative fait clairement partie du quotidien des développeurs web.</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_gx5P46E7AOGbdXJHOE_4QcdeNyoufFU9Pap1NmXF1bP1wnaF6nmSEvdPoMtaBdLYMGtoMHZHFeJVjFhHBXnHIiEqn9h7HqNiiS8c_9ZAwP_nDvj4aKMiA2v4XQmXAUc9xcbQH11ygmZ_uHgX2WR7wBtDPIcvXzaQH1La_3OSwHDqX-A0tGgL</guid>
+  </item>
+  <item>
+    <title>Les agents d'IA redéfinissent l'avenir du développement web, plus vite que prévu - Ma Gazette</title>
+    <link>/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_i0njAjeqJggLcf-oZ0Zjezgiy_FBfi1ZQ_dWFmpNVsqqvpqZOqW4GwFNv_rR7QjBCpJtocTaX2Cj8s8J8ItYO8PxRjXCsowUYAM0fnnAzVedn-QI9kI7nK7UJrvYAWDupu6vX43UP-_XsrMy1fnCI-LbjtHN-jScJL7XBKGSBo3VvJxaMQTUrdRAaZCK1NGr5kFBRKRcJiwOzBcrwy5X3-LmgZVWvZzYEg3p80WavqM8e7y5ni8pjwy9pwc</link>
+    <description>May 19, 2026 - Les agents d’intelligence artificielle transforment rapidement le monde du développement web, amorçant un changement que de…</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_i0njAjeqJggLcf-oZ0Zjezgiy_FBfi1ZQ_dWFmpNVsqqvpqZOqW4GwFNv_rR7QjBCpJtocTaX2Cj8s8J8ItYO8PxRjXCsowUYAM0fnnAzVedn-QI9kI7nK7UJrvYAWDupu6vX43UP-_XsrMy1fnCI-LbjtHN-jScJL7XBKGSBo3VvJxaMQTUrdRAaZCK1NGr5kFBRKRcJiwOzBcrwy5X3-LmgZVWvZzYEg3p80WavqM8e7y5ni8pjwy9pwc</guid>
+  </item>
+  <item>
+    <title>Guide complet : Intégrer l'IA dans le développement web en 2026 | Bluewave</title>
+    <link>/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_jTBOMm_DnPZ7Q5eWjTte1CS995gei_Mb0kaUfXgRhffK86EJAQTLHT4o1Tzz1frEc_1pRkAYnuIJoeQBrhsaKnIsxTuaVgf8upNfwCAGsL4dVI1MteHK6GeJqEOfBMJ_mP1oMnbdZrq0rz92KBjnb5fw3ADFanBnO4DWZQDzQk8Sm8Uqeq3LnjYdfnhOqXLk-aOi3LfqdE-BcqYE3Jv0WRDHAA</link>
+    <description>December 26, 2025 - En 2025, plus de 78% des entreprises françaises intègrent des solutions d’intelligence artificielle dans leurs applications web…</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AUbMt5rqdHGjayS1YAFP50jDGSXXt0qJ2Jq_14A_jTBOMm_DnPZ7Q5eWjTte1CS995gei_Mb0kaUfXgRhffK86EJAQTLHT4o1Tzz1frEc_1pRkAYnuIJoeQBrhsaKnIsxTuaVgf8upNfwCAGsL4dVI1MteHK6GeJqEOfBMJ_mP1oMnbdZrq0rz92KBjnb5fw3ADFanBnO4DWZQDzQk8Sm8Uqeq3LnjYdfnhOqXLk-aOi3LfqdE-BcqYE3Jv0WRDHAA</guid>
+  </item>
+  <item>
+    <title>AI in Web Development: How Teams Build Smarter Now</title>
+    <link>/go/v1/AYfJ8jfocyqMayS1YAHLH8_5_ScX412rGgnO7A2ejjXm2Fv4Imx4lCjO32me82DBf_vKCeT323_eW9PT2gJGteJKxn08dByEWf6LFkLw1vf3gvBxoI4a8v2rLoissqPFTN8recZPlGh7N86RUE_ojqMMFEZPnTAK5Pmv0CoewB26_ov4-BdxysqgnNkh9SVh3N-jtyMiZBED46LhwXUJ</link>
+    <description>August 3, 2026 - AI in web development is the use of machine learning models and AI-powered tools to build, test, and maintain websites and web…</description>
+    <pubDate>Fri, 18 Dec 2026 04:25:23 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AYfJ8jfocyqMayS1YAHLH8_5_ScX412rGgnO7A2ejjXm2Fv4Imx4lCjO32me82DBf_vKCeT323_eW9PT2gJGteJKxn08dByEWf6LFkLw1vf3gvBxoI4a8v2rLoissqPFTN8recZPlGh7N86RUE_ojqMMFEZPnTAK5Pmv0CoewB26_ov4-BdxysqgnNkh9SVh3N-jtyMiZBED46LhwXUJ</guid>
+  </item>
+  </channel>
+</rss>
