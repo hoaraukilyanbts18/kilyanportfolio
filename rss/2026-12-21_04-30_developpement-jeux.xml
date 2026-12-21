@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille IA - Developpement Jeux</title>
+    <link>https://github.com/hoaraukilyanbts18/kilyanportfolio</link>
+    <description>Veille technologique automatisee sur : developpement jeux</description>
+    <language>fr</language>
+    <lastBuildDate>Mon, 21 Dec 2026 04:30:02 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 04:30:02 +0000</pubDate>
+  <item>
+    <title>Meilleurs outils IA pour le développement de jeux vidéo en 2026</title>
+    <link>https://resources.rework.com/fr/tools/ai-tools/best-ai-tools-for-game-development-2026</link>
+    <description>Le meilleur outil IA pour le développement de jeux vidéo dépend entièrement de l'étape de la chaîne de production qui fait goulot d'étranglement. Meshy AI et Kaedim sont en tête de la génération 3D à partir de texte ou d'images de référence, Inworld AI et Charisma.ai prennent en charge les dialogues de PNJ et la narration interactive, ElevenLabs couvre le jeu vocal et le son, Promethean AI aide à construire les niveaux et les environnements, et GitHub Copilot reste la référence pour le scripting de moteur et le code de gameplay. Ce guide classe 14 outils selon la mission pour laquelle vous les recrutez, et non selon une note globale unique, car un générateur de textures et un agent de codage autonome ne résolvent pas du tout les mêmes problèmes.</description>
+    <pubDate>Mon, 21 Dec 2026 04:30:02 +0000</pubDate>
+    <guid isPermaLink="true">https://resources.rework.com/fr/tools/ai-tools/best-ai-tools-for-game-development-2026</guid>
+  </item>
+  </channel>
+</rss>
