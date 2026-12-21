@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille IA - Devellopement Web</title>
+    <link>https://github.com/hoaraukilyanbts18/kilyanportfolio</link>
+    <description>Veille technologique automatisee sur : devellopement web</description>
+    <language>fr</language>
+    <lastBuildDate>Mon, 21 Dec 2026 04:30:50 +0000</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 04:30:50 +0000</pubDate>
+  <item>
+    <title>Intelligence artificielle (IA) Actualité, guides pratiques et ...</title>
+    <link>https://www.zdnet.fr/intelligence-artificielle-ia-4000237536q.htm</link>
+    <description>L'intelligence artificielle (IA) représente l'aptitude d'une machine à reproduire une partie des capacités du cerveau humain. En pratique, l'IA est déjà présente dans de nombreux domaines de notre société, de la santé à l'économie, en passant par la défense et la logistique, ou encore dans les industries culturelles. Elle se base notamment sur des méthodes de machine learning et de deep learning.</description>
+    <pubDate>Mon, 21 Dec 2026 04:30:50 +0000</pubDate>
+    <guid isPermaLink="true">https://www.zdnet.fr/intelligence-artificielle-ia-4000237536q.htm</guid>
+  </item>
+  <item>
+    <title>Artificial intelligence for web development: Perspectives ...</title>
+    <link>https://onlinelibrary.wiley.com/doi/10.1002/aaai.70051</link>
+    <description>Feb 8, 2026 · Now, with the introduction of Artificial Intelligence (AI), the field is again at the cusp of a transformation as the latest AI tools might change how to develop for the web yet again. The objective of this study is to look into this phenomenon and understand how AI is changing web development.</description>
+    <pubDate>Mon, 21 Dec 2026 04:30:50 +0000</pubDate>
+    <guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1002/aaai.70051</guid>
+  </item>
+  <item>
+    <title>Avenir du développeur web face à l'IA en 2026 : guide pour ...</title>
+    <link>https://www.codeyourweb.org/developpement-informatique/avenir-developpeur-web-face-intelligence-artificielle-2026/</link>
+    <description>La réponse en bref : non, les sources citées dans cet article ne montrent pas que le métier de développeur web disparaît. L'IA automatise une partie des tâches, l'usage de ces outils est désormais courant chez les développeurs, mais leur fiabilité reste discutée et les gains de productivité ne sont pas acquis partout. Le métier évolue plus qu'il ne s'efface, et c'est l'analyse de la rédaction, pas une certitude : aucune étude ne permet de prévoir ce qu'il sera en 2030.</description>
+    <pubDate>Mon, 21 Dec 2026 04:30:50 +0000</pubDate>
+    <guid isPermaLink="true">https://www.codeyourweb.org/developpement-informatique/avenir-developpeur-web-face-intelligence-artificielle-2026/</guid>
+  </item>
+  <item>
+    <title>How Artificial Intelligence is Impacting the Web Development</title>
+    <link>https://www.geeksforgeeks.org/blogs/how-artificial-intelligence-is-impacting-the-web-development/</link>
+    <description>Web Development is that comprehensive task that is done by web developers, UX designers, etc. behind the scenes to make a fast, secure, and engaging website. But such a development isn't complete if its potential isn't able to interact with the customers seamlessly interested in purchasing the products online from your websites.</description>
+    <pubDate>Mon, 21 Dec 2026 04:30:50 +0000</pubDate>
+    <guid isPermaLink="true">https://www.geeksforgeeks.org/blogs/how-artificial-intelligence-is-impacting-the-web-development/</guid>
+  </item>
+  </channel>
+</rss>
