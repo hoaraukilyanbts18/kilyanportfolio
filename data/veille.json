@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T09:39:44.494Z",
+ "maj": "2026-12-21T10:39:40.015Z",
  "sources": [
   {
    "nom": "Le Monde Informatique (sécurité)",
@@ -55,6 +55,15 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+   "lien": "https://socket.dev/blog/vlad-kachur-securing-ai-development",
+   "source": "Socket",
+   "langue": "en",
+   "date": "2026-12-18T14:54:26.900Z",
+   "theme": "parade",
+   "extrait": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and…"
+  },
   {
    "titre": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
    "lien": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
