@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T10:39:40.015Z",
+ "maj": "2026-12-22T10:17:34.409Z",
  "sources": [
   {
    "nom": "Le Monde Informatique (sécurité)",
@@ -55,6 +55,51 @@
   }
  ],
  "articles": [
+  {
+   "titre": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+   "lien": "https://socket.dev/blog/pymilvus-compromise",
+   "source": "Socket",
+   "langue": "en",
+   "date": "2026-12-22T08:57:00.000Z",
+   "theme": "piege",
+   "extrait": "A malicious release of the popular Python SDK for the Milvus vector database attempts to harvest sensitive credentials and environment variables upon import."
+  },
+  {
+   "titre": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "lien": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "source": "IT-Connect",
+   "langue": "fr",
+   "date": "2026-12-21T22:34:02.000Z",
+   "theme": "parade",
+   "extrait": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI…"
+  },
+  {
+   "titre": "Coding Agent Security for Developers: Secure the Environment Around the Agent",
+   "lien": "https://blog.gitguardian.com/coding-agent-security-developers/",
+   "source": "GitGuardian",
+   "langue": "en",
+   "date": "2026-12-21T16:00:00.000Z",
+   "theme": "parade",
+   "extrait": "AI coding agents do more than write code. Depending on their permissions, they can read local files, run commands, call tools, and use credentials already present in a developer’s…"
+  },
+  {
+   "titre": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "lien": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-21T12:29:54.000Z",
+   "theme": "piege",
+   "extrait": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is…"
+  },
+  {
+   "titre": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "lien": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-21T12:21:36.000Z",
+   "theme": "secret",
+   "extrait": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a…"
+  },
   {
    "titre": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
    "lien": "https://socket.dev/blog/vlad-kachur-securing-ai-development",
