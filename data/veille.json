@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T10:06:45.341Z",
+ "maj": "2026-12-24T10:26:35.072Z",
  "sources": [
   {
    "nom": "Le Monde Informatique (sécurité)",
@@ -55,6 +55,33 @@
   }
  ],
  "articles": [
+  {
+   "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "langue": "en",
+   "date": "2026-12-24T09:24:19.000Z",
+   "theme": "faille",
+   "extrait": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI)…"
+  },
+  {
+   "titre": "AI Coding Agents Are Leaking Credentials: Cursor, Claude Code, Copilot, and MCP",
+   "lien": "https://blog.gitguardian.com/ai-coding-agents-credential-security/",
+   "source": "GitGuardian",
+   "langue": "en",
+   "date": "2026-12-23T13:00:00.000Z",
+   "theme": "secret",
+   "extrait": "Cursor, Claude Code, and GitHub Copilot leave credentials scattered across config files, logs, and shell history that repository and CI scanners never see. Here's where that trail…"
+  },
+  {
+   "titre": "New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It",
+   "lien": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities",
+   "source": "Socket",
+   "langue": "en",
+   "date": "2026-12-23T06:26:00.000Z",
+   "theme": "faille",
+   "extrait": "A 157-task benchmark reveals how agent persistence increases exploitation and why autonomous agents change the risk profile of vulnerable dependencies."
+  },
   {
    "titre": "How to Vibe Code Securely: A Practical Guide to Vibe Coding Security",
    "lien": "https://blog.gitguardian.com/vibe-coding-security/",
