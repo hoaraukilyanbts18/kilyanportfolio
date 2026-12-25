@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T10:26:35.072Z",
+ "maj": "2026-12-25T10:38:21.551Z",
  "sources": [
   {
    "nom": "Le Monde Informatique (sécurité)",
@@ -55,6 +55,15 @@
   }
  ],
  "articles": [
+  {
+   "titre": "AI Security Posture Management (AISPM): An Eight-Phase Guide to Auditing Agent Access",
+   "lien": "https://blog.gitguardian.com/ai-security-posture-management/",
+   "source": "GitGuardian",
+   "langue": "en",
+   "date": "2026-12-24T16:00:00.000Z",
+   "theme": "secret",
+   "extrait": "Every AI agent, MCP server, and API key shifts your security posture. This eight-phase AI security posture management (AISPM) audit shows what your agents can reach, which…"
+  },
   {
    "titre": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "lien": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -369,15 +378,6 @@
    "date": "2026-09-15T04:00:00.000Z",
    "theme": "parade",
    "extrait": "AI is accelerating software creation and cyberattacks alike. Leaders must secure agents and code at inception, enforce controls at runtime, and validate defenses independently."
-  },
-  {
-   "titre": "VMs won't contain cyber-capable agents",
-   "lien": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents/",
-   "source": "Trail of Bits",
-   "langue": "en",
-   "date": "2026-08-26T11:00:00.000Z",
-   "theme": "piege",
-   "extrait": "As part of Patch the Planet , we received preview access to GPT 5.6-Cyber with a simple task: evaluate its cyber capabilities. Recent events inspired me to give it a challenge to…"
   }
  ]
 }
