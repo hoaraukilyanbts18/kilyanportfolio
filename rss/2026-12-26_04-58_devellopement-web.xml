@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille IA - Devellopement Web</title>
+    <link>https://github.com/hoaraukilyanbts18/kilyanportfolio</link>
+    <description>Veille technologique automatisee sur : devellopement web</description>
+    <language>fr</language>
+    <lastBuildDate>Sat, 26 Dec 2026 04:58:55 +0000</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+  <item>
+    <title>Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents</title>
+    <link>https://arxiv.org/abs/2612.38033</link>
+    <description>arXiv:2612.38033v1 Announce Type: new 
+Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike the rendered UI, however, the DOM also encodes elements that a user cannot perceive or interact with, such as hidden modals or disabled controls. As LLMs are sensitive to irrelevant context, such elements might add noise, whilst certainly inflating snapshot size and, consequently, token costs and latency.</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.38033</guid>
+  </item>
+  <item>
+    <title>Intelligence artificielle et sites web : ce qui change en 2026</title>
+    <link>/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6jNKf7KK3Fkoqds7HTikGszb_QXW9gzwMSXODfr_qNLx2FcvzQd3z6ux30ec0WvFSJfWeDzfAZgeoBu2vpC9v0flNBGVsb3-_aHciQu7YFnvs18kZKNtZ4Cu-_VeRp9Acbp4_-Ypmc-gf-CXswPaGNGDDQpXV3r5OAgvjy99qYmnJxxCpDBudcLw_1yF8soF4Vfkn3tl90QHqOZC0BycL</link>
+    <description>September 23, 2026 - En 2026, l’IA accélère le développement web de 30 à 50 % sur les tâches répétitives et facilite la rédaction de contenu, mais ne remplace…</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6jNKf7KK3Fkoqds7HTikGszb_QXW9gzwMSXODfr_qNLx2FcvzQd3z6ux30ec0WvFSJfWeDzfAZgeoBu2vpC9v0flNBGVsb3-_aHciQu7YFnvs18kZKNtZ4Cu-_VeRp9Acbp4_-Ypmc-gf-CXswPaGNGDDQpXV3r5OAgvjy99qYmnJxxCpDBudcLw_1yF8soF4Vfkn3tl90QHqOZC0BycL</guid>
+  </item>
+  <item>
+    <title>Nouveautés du développement web : IA, PWA et mobile-first</title>
+    <link>/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachkg4bPDLtulvfuMU8gfq-nHwztvbe7pBEdqxxuevOktx19lD9S_aQftLKPT-gpIKNTsU0pos4we2NqRZYA0zSFvMQOoIq4l7b6IvRbK_DfK98_Mc7BABkqMdywqjEJgWla8w4PGP8KRxaIjeUP9wXwxiqiscQ_AZyElYehf5aA8LpvN4RDy_0bWtf2Crki1B0U78PAzJumo89a07R45DL-kF2Fk1eXPAIFYkL</link>
+    <description>September 13, 2026 - Les nouveautés en matière de développement web à surveiller : privilégiez l’Intelligence artificielle et le Machine Learning pour…</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachkg4bPDLtulvfuMU8gfq-nHwztvbe7pBEdqxxuevOktx19lD9S_aQftLKPT-gpIKNTsU0pos4we2NqRZYA0zSFvMQOoIq4l7b6IvRbK_DfK98_Mc7BABkqMdywqjEJgWla8w4PGP8KRxaIjeUP9wXwxiqiscQ_AZyElYehf5aA8LpvN4RDy_0bWtf2Crki1B0U78PAzJumo89a07R45DL-kF2Fk1eXPAIFYkL</guid>
+  </item>
+  <item>
+    <title>Intelligence artificielle et développement web : guide complet 2026</title>
+    <link>/go/v1/ASmuUDmVW9KHay9JHAGloca_Lse_kh2fJLSDunDGg0FEIBHDzpgb8EvsD0j1jn4lNljv5ZgyCmUZ5h5nVP9SdJkcpebwQTFP7h3tLI4qpobKrQafVeg7c2CBF9mWR3yo_w2E5W6zd9pWdUoKlkwk-WFlEE2qQRjrAuy1QV6GX1CunVBspijuCVLn8ZQ49H2m6FsqKR-JnxYgQlH_tpiSCnHkk4_CkhYmNupTXeKocFfvnZ5Pck_712ots1C3qAu9qeVaK-0JEbB7o3Jc5nXXIyI-yIW8CQ</link>
+    <description>March 17, 2026 - En 2026, la réalité est toute autre : l'intelligence artificielle fait partie intégrante du workflow de développement, au même titre…</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/ASmuUDmVW9KHay9JHAGloca_Lse_kh2fJLSDunDGg0FEIBHDzpgb8EvsD0j1jn4lNljv5ZgyCmUZ5h5nVP9SdJkcpebwQTFP7h3tLI4qpobKrQafVeg7c2CBF9mWR3yo_w2E5W6zd9pWdUoKlkwk-WFlEE2qQRjrAuy1QV6GX1CunVBspijuCVLn8ZQ49H2m6FsqKR-JnxYgQlH_tpiSCnHkk4_CkhYmNupTXeKocFfvnZ5Pck_712ots1C3qAu9qeVaK-0JEbB7o3Jc5nXXIyI-yIW8CQ</guid>
+  </item>
+  <item>
+    <title>Développement web augmenté par l'IA : outils, modèles et usages</title>
+    <link>/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachgRtSsXC4Rg42A8v_kUM6wLJWb9z05EA5Erp8p-sWPIDXQxSOM9cJdol5cokkD0MXUmrSbTnfhEiiHq8VP29cT0LZ3QEXxEWGqaNXuOigdtYSELQzqSeOABqvMzQ7rKkNMslaoueQSbDHcojjBJYQ8sBaPH1l__xrRKyvlv79BYAV7r_mQxMG</link>
+    <description>October 14, 2026 - En 2026, l’intelligence artificielle générative fait clairement partie du quotidien des développeurs web.</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachgRtSsXC4Rg42A8v_kUM6wLJWb9z05EA5Erp8p-sWPIDXQxSOM9cJdol5cokkD0MXUmrSbTnfhEiiHq8VP29cT0LZ3QEXxEWGqaNXuOigdtYSELQzqSeOABqvMzQ7rKkNMslaoueQSbDHcojjBJYQ8sBaPH1l__xrRKyvlv79BYAV7r_mQxMG</guid>
+  </item>
+  <item>
+    <title>Guide complet : Intégrer l'IA dans le développement web en 2026 | Bluewave</title>
+    <link>/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachig9Vh3uOVc7wS7Pe5ValiSUiZwWiXwbyxUt4BMHIwzJx-8Z02Wy3KO5JHW-kZpfFEPV-1WAZ_Vpo5oJZw6TeGm7ZbZ4Rge0tVkylMAVJeUw191oF3Ylo6IMuOIU7z37oYWuIQ23TCCitWKlWwXrj24w7K5YSeHvxAS8SfkljzIoy6j8RvYkwicxAH2Z9eI4r85q8UCdaKYYwu12eUuA6miMJBA</link>
+    <description>December 26, 2025 - En 2025, plus de 78% des entreprises françaises intègrent des solutions d’intelligence artificielle dans leurs applications web, contre…</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachig9Vh3uOVc7wS7Pe5ValiSUiZwWiXwbyxUt4BMHIwzJx-8Z02Wy3KO5JHW-kZpfFEPV-1WAZ_Vpo5oJZw6TeGm7ZbZ4Rge0tVkylMAVJeUw191oF3Ylo6IMuOIU7z37oYWuIQ23TCCitWKlWwXrj24w7K5YSeHvxAS8SfkljzIoy6j8RvYkwicxAH2Z9eI4r85q8UCdaKYYwu12eUuA6miMJBA</guid>
+  </item>
+  <item>
+    <title>IA et développement web : productivité améliorée ou menace ? - Les actualités des Forges du Web</title>
+    <link>/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachkVU139bhEiVh8MWRNmR7bMF76ccFc2T27ebH9LT9eTJvMqugUIT5iH4rnvg2n_VvYdi4fwgV3FgE1iyBYQCBQytjnykvdwwEb43F-PGvWyH1sooP_KBUCIZer0yfRHx4-y3hAmpo3LBo_2mHyUUPehReGLwgKxUYRz6IJFJy49qkyy9cCiDYal_zEhX2vQM</link>
+    <description>June 22, 2026 - L’intelligence artificielle transforme déjà les métiers du web.</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachkVU139bhEiVh8MWRNmR7bMF76ccFc2T27ebH9LT9eTJvMqugUIT5iH4rnvg2n_VvYdi4fwgV3FgE1iyBYQCBQytjnykvdwwEb43F-PGvWyH1sooP_KBUCIZer0yfRHx4-y3hAmpo3LBo_2mHyUUPehReGLwgKxUYRz6IJFJy49qkyy9cCiDYal_zEhX2vQM</guid>
+  </item>
+  <item>
+    <title>L'IA et le développement web en 2026 : révolution ou évolution ? | Blog Evan Davison</title>
+    <link>/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachi4qnPmsZ20nEyH7dmBxfaOgWuW0KPbdIBwXmV4ygok4YRYodYZQqCz4zlb-kQxm7Ifu1g4ng6JmKz9OjHpSTlfc9-zto0n5no5Wkja119eORRv75-x0uau8oKDVfZRaLTbhS8qff5zTU7jcdSvtKYhi7sYWwhqVzM-VYgJZaQ254HX5XjBUY55r4k3H2l0ET-As</link>
+    <description>October 20, 2026 - En 2026, les outils d’IA appliqués au développement web ont considérablement progressé.</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AaYAD_u0OR-Zay9JHAFQSWnTYXisYmQl8d2eNachi4qnPmsZ20nEyH7dmBxfaOgWuW0KPbdIBwXmV4ygok4YRYodYZQqCz4zlb-kQxm7Ifu1g4ng6JmKz9OjHpSTlfc9-zto0n5no5Wkja119eORRv75-x0uau8oKDVfZRaLTbhS8qff5zTU7jcdSvtKYhi7sYWwhqVzM-VYgJZaQ254HX5XjBUY55r4k3H2l0ET-As</guid>
+  </item>
+  <item>
+    <title>Développement web et IA : le guide complet 2026 | Blog Intelligence Academy | Intelligence Academy</title>
+    <link>/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6gKDNTbGM2bMwB4yYM-3UGsg9QGbbZKNfSrrWrTgEopQ2oRIRmfGfzg5gEj4QRuotq8R0zse3w1DW9r0-BNlcs9UtDGvaWv-yoDS2bpQuZ9vIEp9feSlExxxACvqrt58FdUegudAcWoAaOTDobOUKPx0I34xKG84-fdsieG3j7BqoM5-qvmntX4BP_iMwHGjI9_XtPA8ZnPLOHIO6tb6zBg</link>
+    <description>October 9, 2026 - L'IA réduit le temps de développement web de 30 à 55% — selon les données OCDE et GitHub sur l'adoption des outils IA par les développeurs</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6gKDNTbGM2bMwB4yYM-3UGsg9QGbbZKNfSrrWrTgEopQ2oRIRmfGfzg5gEj4QRuotq8R0zse3w1DW9r0-BNlcs9UtDGvaWv-yoDS2bpQuZ9vIEp9feSlExxxACvqrt58FdUegudAcWoAaOTDobOUKPx0I34xKG84-fdsieG3j7BqoM5-qvmntX4BP_iMwHGjI9_XtPA8ZnPLOHIO6tb6zBg</guid>
+  </item>
+  <item>
+    <title>Sites web : notre sélection des meilleurs outils IA ...</title>
+    <link>/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6g10pwtxp_E43qF2T9MjZBtC7c1eQkB5f8a8s4ylkKudUo-4awjH6qUT5Y7HfCFwDThY4tEXs0s_cHL9bGlvTxgXQgTSeLgI9PGv_i4joSKbh8xoZt2rNWnCGbLyeJ3kMF2zEUUh6WkUmow01SxYsBzJvHFfof__HG0m-zjwQ37KVdRxzPbBf-QGBqbdqGy9tzi42oUGhGwoLBVq81Zbfyou2PZsmVgKVtmgyJdFSpU8B</link>
+    <description>October 23, 2026 - By 2026, AI-assisted website creation will be centered around platforms capable of addressing a wide range of needs, from advanced…</description>
+    <pubDate>Sat, 26 Dec 2026 04:58:55 +0000</pubDate>
+    <guid isPermaLink="true">/go/v1/AbjJ7SdFy7_Gay9JHAHJ0pouEz2yFXuEobGBo4L6g10pwtxp_E43qF2T9MjZBtC7c1eQkB5f8a8s4ylkKudUo-4awjH6qUT5Y7HfCFwDThY4tEXs0s_cHL9bGlvTxgXQgTSeLgI9PGv_i4joSKbh8xoZt2rNWnCGbLyeJ3kMF2zEUUh6WkUmow01SxYsBzJvHFfof__HG0m-zjwQ37KVdRxzPbBf-QGBqbdqGy9tzi42oUGhGwoLBVq81Zbfyou2PZsmVgKVtmgyJdFSpU8B</guid>
+  </item>
+  </channel>
+</rss>
